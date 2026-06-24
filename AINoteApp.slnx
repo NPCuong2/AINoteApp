@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/.github/" />
+  <Folder Name="/.github/workflows/">
+    <File Path="ci.yml" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path=".env" />
+    <File Path="docker-compose.yml" />
+    <File Path="Dockerfile" />
+  </Folder>
+  <Project Path="AINoteApp.API/AINoteApp.API.csproj" />
+  <Project Path="AINoteApp.Application/AINoteApp.Application.csproj" />
+  <Project Path="AINoteApp.Domain/AINoteApp.Domain.csproj" />
+  <Project Path="AINoteApp.Infrastructure/AINoteApp.Infrastructure.csproj" />
+</Solution>

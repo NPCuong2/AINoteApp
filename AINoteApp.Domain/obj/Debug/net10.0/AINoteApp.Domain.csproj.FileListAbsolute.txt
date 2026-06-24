@@ -1,0 +1,24 @@
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\bin\Debug\net10.0\AINoteApp.Domain.deps.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\bin\Debug\net10.0\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\bin\Debug\net10.0\AINoteApp.Domain.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.AssemblyInfoInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.AssemblyInfo.cs
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.csproj.CoreCompileInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.sourcelink.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\refint\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\ref\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\bin\Debug\net10.0\AINoteApp.Domain.deps.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\bin\Debug\net10.0\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\bin\Debug\net10.0\AINoteApp.Domain.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.AssemblyInfoInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.AssemblyInfo.cs
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.csproj.CoreCompileInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.sourcelink.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\refint\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\AINoteApp.Domain.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Domain\obj\Debug\net10.0\ref\AINoteApp.Domain.dll

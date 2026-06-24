@@ -1,0 +1,1526 @@
+Using launch settings from AINoteApp.API\Properties\launchSettings.json...
+info: Microsoft.Hosting.Lifetime[14]
+      Now listening on: http://localhost:5148
+info: Microsoft.Hosting.Lifetime[0]
+      Application started. Press Ctrl+C to shut down.
+info: Microsoft.Hosting.Lifetime[0]
+      Hosting environment: Development
+info: Microsoft.Hosting.Lifetime[0]
+      Content root path: E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.API
+warn: Microsoft.AspNetCore.HttpsPolicy.HttpsRedirectionMiddleware[3]
+      Failed to determine the https port for redirect.
+warn: LuckyPennySoftware.MediatR.License[0]
+      You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'AiLog'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'Note' has a global query filter defined and is the required end of a relationship with the entity 'Attachment'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'AuditLog'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'Note' has a global query filter defined and is the required end of a relationship with the entity 'Comment'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'Note' has a global query filter defined and is the required end of a relationship with the entity 'Mindmap'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'Note' has a global query filter defined and is the required end of a relationship with the entity 'NoteTag'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'Notification'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'Subscription'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'Tag'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'Workspace'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+warn: Microsoft.EntityFrameworkCore.Model.Validation[10622]
+      Entity 'User' has a global query filter defined and is the required end of a relationship with the entity 'WorkspaceMember'. This may lead to unexpected results when the required entity is filtered out. Either configure the navigation as optional, or define matching query filters for both entities in the navigation. See https://go.microsoft.com/fwlink/?linkid=2131316 for more information.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (72ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+      FROM [Permissions] AS [p]
+      WHERE [p].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (15ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+warn: Microsoft.EntityFrameworkCore.Query[20504]
+      Compiling a query which loads related collections for more than one collection navigation, either via 'Include' or through projection, but no 'QuerySplittingBehavior' has been configured. By default, Entity Framework will use 'QuerySplittingBehavior.SingleQuery', which can potentially result in slow query performance. See https://go.microsoft.com/fwlink/?linkid=2134277 for more information. To identify the query that's triggering this warning call 'ConfigureWarnings(w => w.Throw(RelationalEventId.MultipleCollectionIncludeWarning))'.
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (24ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[EndDate], [s].[IsDeleted], [s].[PlanType], [s].[StartDate], [s].[Status], [s].[UpdatedAt], [s].[UserId]
+      FROM [Subscriptions] AS [s]
+      WHERE [s].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+      FROM [Permissions] AS [p]
+      WHERE [p].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @id
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (16ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (26ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+      FROM [Permissions] AS [p]
+      WHERE [p].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[AiUsageResetDate], [s].[AiUsageToday], [s].[AvatarUrl], [s].[CreatedAt], [s].[DeletedAt], [s].[Email], [s].[FullName], [s].[IsActive], [s].[IsDeleted], [s].[PasswordHash], [s].[PlanType], [s].[Role], [s].[RoleId], [s].[UpdatedAt], [s].[Id0], [s0].[Id], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[IsDeleted], [s0].[IsGranted], [s0].[PermissionId], [s0].[UpdatedAt], [s0].[UserId], [s0].[Id0], [s0].[Action], [s0].[CreatedAt0], [s0].[DeletedAt0], [s0].[Description], [s0].[IsDeleted0], [s0].[Name], [s0].[Resource], [s0].[UpdatedAt0], [s].[CreatedAt0], [s].[DeletedAt0], [s].[Description], [s].[IsDeleted0], [s].[IsSystem], [s].[Name], [s].[UpdatedAt0], [s1].[Id], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[IsDeleted], [s1].[PermissionId], [s1].[RoleId], [s1].[UpdatedAt], [s1].[Id0], [s1].[Action], [s1].[CreatedAt0], [s1].[DeletedAt0], [s1].[Description], [s1].[IsDeleted0], [s1].[Name], [s1].[Resource], [s1].[UpdatedAt0]
+      FROM (
+          SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id] AS [Id0], [r0].[CreatedAt] AS [CreatedAt0], [r0].[DeletedAt] AS [DeletedAt0], [r0].[Description], [r0].[IsDeleted] AS [IsDeleted0], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [Users] AS [u]
+          LEFT JOIN (
+              SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+              FROM [Roles] AS [r]
+              WHERE [r].[IsDeleted] = CAST(0 AS bit)
+          ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+          WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+      ) AS [s]
+      LEFT JOIN (
+          SELECT [u0].[Id], [u0].[CreatedAt], [u0].[DeletedAt], [u0].[IsDeleted], [u0].[IsGranted], [u0].[PermissionId], [u0].[UpdatedAt], [u0].[UserId], [p0].[Id] AS [Id0], [p0].[Action], [p0].[CreatedAt] AS [CreatedAt0], [p0].[DeletedAt] AS [DeletedAt0], [p0].[Description], [p0].[IsDeleted] AS [IsDeleted0], [p0].[Name], [p0].[Resource], [p0].[UpdatedAt] AS [UpdatedAt0]
+          FROM [UserPermissions] AS [u0]
+          INNER JOIN (
+              SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+              FROM [Permissions] AS [p]
+              WHERE [p].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p0] ON [u0].[PermissionId] = [p0].[Id]
+          WHERE [u0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s0] ON [s].[Id] = [s0].[UserId]
+      LEFT JOIN (
+          SELECT [r1].[Id], [r1].[CreatedAt], [r1].[DeletedAt], [r1].[IsDeleted], [r1].[PermissionId], [r1].[RoleId], [r1].[UpdatedAt], [p2].[Id] AS [Id0], [p2].[Action], [p2].[CreatedAt] AS [CreatedAt0], [p2].[DeletedAt] AS [DeletedAt0], [p2].[Description], [p2].[IsDeleted] AS [IsDeleted0], [p2].[Name], [p2].[Resource], [p2].[UpdatedAt] AS [UpdatedAt0]
+          FROM [RolePermissions] AS [r1]
+          INNER JOIN (
+              SELECT [p1].[Id], [p1].[Action], [p1].[CreatedAt], [p1].[DeletedAt], [p1].[Description], [p1].[IsDeleted], [p1].[Name], [p1].[Resource], [p1].[UpdatedAt]
+              FROM [Permissions] AS [p1]
+              WHERE [p1].[IsDeleted] = CAST(0 AS bit)
+          ) AS [p2] ON [r1].[PermissionId] = [p2].[Id]
+          WHERE [r1].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[Id0] = [s1].[RoleId]
+      ORDER BY [s].[Id], [s].[Id0], [s0].[Id], [s0].[Id0], [s1].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (18ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN [Roles] AS [r] ON [u].[RoleId] = [r].[Id]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+      FROM [Permissions] AS [p]
+      WHERE [p].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@name='?' (Size = 450)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit) AND [r].[Name] = @name
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (DbType = Boolean), @p6='?' (DbType = Guid), @p7='?' (Size = 4000), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (DbType = Guid), @p11='?' (DbType = Guid), @p12='?' (DbType = DateTime2), @p13='?' (DbType = DateTime2), @p14='?' (Size = 4000), @p15='?' (DbType = Boolean), @p16='?' (DbType = Boolean), @p17='?' (Size = 450), @p18='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [AuditLogs] ([Id], [Action], [CreatedAt], [DeletedAt], [IpAddress], [IsDeleted], [TargetId], [TargetType], [UpdatedAt], [UserAgent], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+      INSERT INTO [Roles] ([Id], [CreatedAt], [DeletedAt], [Description], [IsDeleted], [IsSystem], [Name], [UpdatedAt])
+      VALUES (@p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit) AND [r].[Id] = @id AND [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [p].[Id], [p].[Action], [p].[CreatedAt], [p].[DeletedAt], [p].[Description], [p].[IsDeleted], [p].[Name], [p].[Resource], [p].[UpdatedAt]
+      FROM [Permissions] AS [p]
+      WHERE [p].[IsDeleted] = CAST(0 AS bit) AND [p].[Id] = @id AND [p].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[IsDeleted], [r].[PermissionId], [r].[RoleId], [r].[UpdatedAt]
+      FROM [RolePermissions] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (DbType = Boolean), @p6='?' (DbType = Guid), @p7='?' (Size = 4000), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (DbType = Guid), @p11='?' (DbType = Guid), @p12='?' (DbType = DateTime2), @p13='?' (DbType = DateTime2), @p14='?' (DbType = Boolean), @p15='?' (DbType = Guid), @p16='?' (DbType = Guid), @p17='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [AuditLogs] ([Id], [Action], [CreatedAt], [DeletedAt], [IpAddress], [IsDeleted], [TargetId], [TargetType], [UpdatedAt], [UserAgent], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+      INSERT INTO [RolePermissions] ([Id], [CreatedAt], [DeletedAt], [IsDeleted], [PermissionId], [RoleId], [UpdatedAt])
+      VALUES (@p11, @p12, @p13, @p14, @p15, @p16, @p17);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[IsDeleted], [r].[PermissionId], [r].[RoleId], [r].[UpdatedAt]
+      FROM [RolePermissions] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[IsDeleted], [r].[PermissionId], [r].[RoleId], [r].[UpdatedAt]
+      FROM [RolePermissions] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit) AND [r].[Id] = @id AND [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (DbType = Boolean), @p6='?' (DbType = Guid), @p7='?' (Size = 4000), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (DbType = Guid), @p13='?' (DbType = Guid), @p11='?' (DbType = DateTime2), @p12='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [AuditLogs] ([Id], [Action], [CreatedAt], [DeletedAt], [IpAddress], [IsDeleted], [TargetId], [TargetType], [UpdatedAt], [UserAgent], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+      UPDATE [RolePermissions] SET [DeletedAt] = @p11, [IsDeleted] = @p12
+      OUTPUT 1
+      WHERE [Id] = @p13;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Guid), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Folders] ([Id], [Color], [CreatedAt], [DeletedAt], [IsDeleted], [Name], [ParentId], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Tags] ([Id], [Color], [CreatedAt], [DeletedAt], [IsDeleted], [Name], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Guid), @p5='?' (DbType = Boolean), @p6='?' (DbType = Boolean), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = DateTime2), @p10='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Notes] ([Id], [Content], [CreatedAt], [DeletedAt], [FolderId], [IsDeleted], [IsPinned], [Tags], [Title], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[@p10='?' (DbType = Guid), @p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Guid), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (DbType = DateTime2), @p9='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notes] SET [Content] = @p0, [CreatedAt] = @p1, [DeletedAt] = @p2, [FolderId] = @p3, [IsDeleted] = @p4, [IsPinned] = @p5, [Tags] = @p6, [Title] = @p7, [UpdatedAt] = @p8, [UserId] = @p9
+      OUTPUT 1
+      WHERE [Id] = @p10;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+      FROM [Tags] AS [t]
+      WHERE [t].[Id] = @id AND [t].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@noteId='?' (DbType = Guid), @tagId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[NoteId], [n].[TagId]
+      FROM [NoteTags] AS [n]
+      WHERE [n].[NoteId] = @noteId AND [n].[TagId] = @tagId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [NoteTags] ([NoteId], [TagId])
+      VALUES (@p0, @p1);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+      FROM [Tags] AS [t]
+      WHERE [t].[Id] = @id AND [t].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@noteId='?' (DbType = Guid), @tagId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[NoteId], [n].[TagId]
+      FROM [NoteTags] AS [n]
+      WHERE [n].[NoteId] = @noteId AND [n].[TagId] = @tagId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      DELETE FROM [NoteTags]
+      OUTPUT 1
+      WHERE [NoteId] = @p0 AND [TagId] = @p1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Boolean), @p5='?' (DbType = Guid), @p6='?' (DbType = Guid), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Comments] ([Id], [Content], [CreatedAt], [DeletedAt], [IsDeleted], [NoteId], [ParentId], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int64), @p4='?' (Size = 4000), @p5='?' (Size = 4000), @p6='?' (DbType = Boolean), @p7='?' (DbType = Guid), @p8='?' (Size = 4000), @p9='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Attachments] ([Id], [CreatedAt], [DeletedAt], [FileSize], [FileType], [FileUrl], [IsDeleted], [NoteId], [OcrText], [UpdatedAt])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (44ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (Size = 4000), @p5='?' (DbType = Guid), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Mindmaps] ([Id], [CreatedAt], [DeletedAt], [IsDeleted], [MermaidCode], [NoteId], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Guid), @p7='?' (DbType = Int32), @p8='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Workspaces] ([Id], [CreatedAt], [DeletedAt], [Description], [IsDeleted], [Name], [OwnerId], [PlanType], [UpdatedAt])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[Id], [w].[CreatedAt], [w].[DeletedAt], [w].[Description], [w].[IsDeleted], [w].[Name], [w].[OwnerId], [w].[PlanType], [w].[UpdatedAt]
+      FROM [Workspaces] AS [w]
+      WHERE [w].[Id] = @id AND [w].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@workspaceId='?' (DbType = Guid), @userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[WorkspaceId], [w].[UserId], [w].[JoinedAt], [w].[Role]
+      FROM [WorkspaceMembers] AS [w]
+      WHERE [w].[WorkspaceId] = @workspaceId AND [w].[UserId] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [WorkspaceMembers] ([UserId], [WorkspaceId], [JoinedAt], [Role])
+      VALUES (@p0, @p1, @p2, @p3);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[Id], [w].[CreatedAt], [w].[DeletedAt], [w].[Description], [w].[IsDeleted], [w].[Name], [w].[OwnerId], [w].[PlanType], [w].[UpdatedAt]
+      FROM [Workspaces] AS [w]
+      WHERE [w].[Id] = @id AND [w].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@workspaceId='?' (DbType = Guid), @userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[WorkspaceId], [w].[UserId], [w].[JoinedAt], [w].[Role]
+      FROM [WorkspaceMembers] AS [w]
+      WHERE [w].[WorkspaceId] = @workspaceId AND [w].[UserId] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p3='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Int32)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [WorkspaceMembers] SET [JoinedAt] = @p0, [Role] = @p1
+      OUTPUT 1
+      WHERE [UserId] = @p2 AND [WorkspaceId] = @p3;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt]
+      FROM [Users] AS [u]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt]
+      FROM [Users] AS [u]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Users] SET [AiUsageToday] = @p0, [UpdatedAt] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (Size = 4000), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = Guid), @p8='?' (Size = 4000), @p9='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Notebooks] ([Id], [CreatedAt], [DeletedAt], [Description], [IsDeleted], [IsShared], [Language], [OwnerId], [Title], [UpdatedAt])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (DbType = DateTime2), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Boolean), @p10='?' (Size = 4000), @p11='?' (DbType = DateTime2), @p12='?' (DbType = Guid), @p13='?' (DbType = Int64), @p14='?' (Size = 4000), @p15='?' (DbType = Int32), @p16='?' (Size = 4000), @p17='?' (Size = 4000), @p18='?' (DbType = Int32), @p19='?' (DbType = DateTime2), @p20='?' (DbType = Guid), @p21='?' (Size = 4000), @p22='?' (DbType = DateTime2), @p23='?' (DbType = DateTime2), @p24='?' (DbType = Int32), @p25='?' (DbType = Boolean), @p26='?' (Size = 4000), @p27='?' (DbType = Guid), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime2), @p30='?' (DbType = Guid), @p31='?' (Size = 4000), @p32='?' (DbType = DateTime2), @p33='?' (DbType = DateTime2), @p34='?' (DbType = Int32), @p35='?' (DbType = Boolean), @p36='?' (Size = 4000), @p37='?' (DbType = Guid), @p38='?' (DbType = Guid), @p39='?' (Size = 4000), @p40='?' (DbType = DateTime2), @p41='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [Sources] ([Id], [ChunkCount], [Content], [ContentType], [CreatedAt], [DeletedAt], [ErrorMessage], [ExternalUrl], [FileName], [IsDeleted], [Language], [LastIndexedAt], [NotebookId], [SizeBytes], [SourceHash], [Status], [StoragePath], [Title], [Type], [UpdatedAt])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19);
+      INSERT INTO [SourceChunks] ([Id], [Content], [CreatedAt], [DeletedAt], [Index], [IsDeleted], [Locator], [SourceId], [TokenEstimate], [UpdatedAt])
+      VALUES (@p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+      INSERT INTO [Embeddings] ([Id], [ContentHash], [CreatedAt], [DeletedAt], [Dimensions], [IsDeleted], [Model], [SourceChunkId], [SourceId], [Text], [UpdatedAt], [VectorJson])
+      VALUES (@p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39, @p40, @p41);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 4000), @p4='?' (DbType = DateTime2), @p5='?' (DbType = DateTime2), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Boolean), @p10='?' (Size = 4000), @p11='?' (DbType = DateTime2), @p12='?' (DbType = Guid), @p13='?' (DbType = Int64), @p14='?' (Size = 4000), @p15='?' (DbType = Int32), @p16='?' (Size = 4000), @p17='?' (Size = 4000), @p18='?' (DbType = Int32), @p19='?' (DbType = DateTime2), @p20='?' (DbType = Guid), @p21='?' (Size = 4000), @p22='?' (DbType = DateTime2), @p23='?' (DbType = DateTime2), @p24='?' (DbType = Int32), @p25='?' (DbType = Boolean), @p26='?' (Size = 4000), @p27='?' (DbType = Guid), @p28='?' (DbType = Int32), @p29='?' (DbType = DateTime2), @p30='?' (DbType = Guid), @p31='?' (Size = 4000), @p32='?' (DbType = DateTime2), @p33='?' (DbType = DateTime2), @p34='?' (DbType = Int32), @p35='?' (DbType = Boolean), @p36='?' (Size = 4000), @p37='?' (DbType = Guid), @p38='?' (DbType = Guid), @p39='?' (Size = 4000), @p40='?' (DbType = DateTime2), @p41='?' (Size = 4000)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [Sources] ([Id], [ChunkCount], [Content], [ContentType], [CreatedAt], [DeletedAt], [ErrorMessage], [ExternalUrl], [FileName], [IsDeleted], [Language], [LastIndexedAt], [NotebookId], [SizeBytes], [SourceHash], [Status], [StoragePath], [Title], [Type], [UpdatedAt])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19);
+      INSERT INTO [SourceChunks] ([Id], [Content], [CreatedAt], [DeletedAt], [Index], [IsDeleted], [Locator], [SourceId], [TokenEstimate], [UpdatedAt])
+      VALUES (@p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27, @p28, @p29);
+      INSERT INTO [Embeddings] ([Id], [ContentHash], [CreatedAt], [DeletedAt], [Dimensions], [IsDeleted], [Model], [SourceChunkId], [SourceId], [Text], [UpdatedAt], [VectorJson])
+      VALUES (@p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39, @p40, @p41);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt]
+      FROM [Users] AS [u]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[Id], [c].[ChatSessionId], [c].[Content], [c].[CreatedAt], [c].[DeletedAt], [c].[IsDeleted], [c].[MessageIndex], [c].[Role], [c].[TokenCount], [c].[UpdatedAt]
+      FROM [ChatMessages] AS [c]
+      WHERE [c].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@notebookId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[Content], [s].[CreatedAt], [s].[DeletedAt], [s].[Index], [s].[IsDeleted], [s].[Locator], [s].[SourceId], [s].[TokenEstimate], [s].[UpdatedAt], [s1].[Id], [s1].[ChunkCount], [s1].[Content], [s1].[ContentType], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[ErrorMessage], [s1].[ExternalUrl], [s1].[FileName], [s1].[IsDeleted], [s1].[Language], [s1].[LastIndexedAt], [s1].[NotebookId], [s1].[SizeBytes], [s1].[SourceHash], [s1].[Status], [s1].[StoragePath], [s1].[Title], [s1].[Type], [s1].[UpdatedAt], [e0].[Id], [e0].[ContentHash], [e0].[CreatedAt], [e0].[DeletedAt], [e0].[Dimensions], [e0].[IsDeleted], [e0].[Model], [e0].[SourceChunkId], [e0].[SourceId], [e0].[Text], [e0].[UpdatedAt], [e0].[VectorJson]
+      FROM [SourceChunks] AS [s]
+      INNER JOIN (
+          SELECT [s0].[Id], [s0].[ChunkCount], [s0].[Content], [s0].[ContentType], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[ErrorMessage], [s0].[ExternalUrl], [s0].[FileName], [s0].[IsDeleted], [s0].[Language], [s0].[LastIndexedAt], [s0].[NotebookId], [s0].[SizeBytes], [s0].[SourceHash], [s0].[Status], [s0].[StoragePath], [s0].[Title], [s0].[Type], [s0].[UpdatedAt]
+          FROM [Sources] AS [s0]
+          WHERE [s0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[SourceId] = [s1].[Id]
+      LEFT JOIN (
+          SELECT [e].[Id], [e].[ContentHash], [e].[CreatedAt], [e].[DeletedAt], [e].[Dimensions], [e].[IsDeleted], [e].[Model], [e].[SourceChunkId], [e].[SourceId], [e].[Text], [e].[UpdatedAt], [e].[VectorJson]
+          FROM [Embeddings] AS [e]
+          WHERE [e].[IsDeleted] = CAST(0 AS bit)
+      ) AS [e0] ON [s].[Id] = [e0].[SourceChunkId]
+      WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s1].[NotebookId] = @notebookId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (18ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (DbType = Guid), @p5='?' (Size = 4000), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Guid), @p8='?' (DbType = Guid), @p9='?' (DbType = Guid), @p10='?' (Size = 4000), @p11='?' (DbType = DateTime2), @p12='?' (DbType = DateTime2), @p13='?' (DbType = Boolean), @p14='?' (DbType = Int32), @p15='?' (DbType = Int32), @p16='?' (DbType = Int32), @p17='?' (DbType = DateTime2), @p18='?' (DbType = Guid), @p19='?' (DbType = Guid), @p20='?' (Size = 4000), @p21='?' (DbType = DateTime2), @p22='?' (DbType = DateTime2), @p23='?' (DbType = Boolean), @p24='?' (DbType = Int32), @p25='?' (DbType = Int32), @p26='?' (DbType = Int32), @p27='?' (DbType = DateTime2), @p28='?' (DbType = Guid), @p29='?' (DbType = Guid), @p30='?' (DbType = DateTime2), @p31='?' (DbType = DateTime2), @p32='?' (DbType = Boolean), @p33='?' (Size = 4000), @p34='?' (Size = 4000), @p35='?' (DbType = Double), @p36='?' (DbType = Guid), @p37='?' (DbType = Guid), @p38='?' (Size = 4000), @p39='?' (DbType = DateTime2), @p40='?' (DbType = Guid), @p41='?' (DbType = Guid), @p42='?' (DbType = DateTime2), @p43='?' (DbType = DateTime2), @p44='?' (DbType = Boolean), @p45='?' (Size = 4000), @p46='?' (Size = 4000), @p47='?' (DbType = Double), @p48='?' (DbType = Guid), @p49='?' (DbType = Guid), @p50='?' (Size = 4000), @p51='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [ChatSessions] ([Id], [CreatedAt], [DeletedAt], [IsDeleted], [NotebookId], [Title], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7);
+      INSERT INTO [ChatMessages] ([Id], [ChatSessionId], [Content], [CreatedAt], [DeletedAt], [IsDeleted], [MessageIndex], [Role], [TokenCount], [UpdatedAt])
+      VALUES (@p8, @p9, @p10, @p11, @p12, @p13, @p14, @p15, @p16, @p17),
+      (@p18, @p19, @p20, @p21, @p22, @p23, @p24, @p25, @p26, @p27);
+      INSERT INTO [Citations] ([Id], [ChatMessageId], [CreatedAt], [DeletedAt], [IsDeleted], [Locator], [Quote], [Score], [SourceChunkId], [SourceId], [SourceTitle], [UpdatedAt])
+      VALUES (@p28, @p29, @p30, @p31, @p32, @p33, @p34, @p35, @p36, @p37, @p38, @p39),
+      (@p40, @p41, @p42, @p43, @p44, @p45, @p46, @p47, @p48, @p49, @p50, @p51);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt]
+      FROM [Users] AS [u]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Users] SET [AiUsageToday] = @p0, [UpdatedAt] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [c].[Id], [c].[CreatedAt], [c].[DeletedAt], [c].[IsDeleted], [c].[NotebookId], [c].[Title], [c].[UpdatedAt], [c].[UserId]
+      FROM [ChatSessions] AS [c]
+      WHERE [c].[IsDeleted] = CAST(0 AS bit) AND [c].[Id] = @id AND [c].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [c].[Id], [c].[ChatSessionId], [c].[Content], [c].[CreatedAt], [c].[DeletedAt], [c].[IsDeleted], [c].[MessageIndex], [c].[Role], [c].[TokenCount], [c].[UpdatedAt]
+      FROM [ChatMessages] AS [c]
+      WHERE [c].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt]
+      FROM [Users] AS [u]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@notebookId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [s].[Id], [s].[Content], [s].[CreatedAt], [s].[DeletedAt], [s].[Index], [s].[IsDeleted], [s].[Locator], [s].[SourceId], [s].[TokenEstimate], [s].[UpdatedAt], [s1].[Id], [s1].[ChunkCount], [s1].[Content], [s1].[ContentType], [s1].[CreatedAt], [s1].[DeletedAt], [s1].[ErrorMessage], [s1].[ExternalUrl], [s1].[FileName], [s1].[IsDeleted], [s1].[Language], [s1].[LastIndexedAt], [s1].[NotebookId], [s1].[SizeBytes], [s1].[SourceHash], [s1].[Status], [s1].[StoragePath], [s1].[Title], [s1].[Type], [s1].[UpdatedAt], [e0].[Id], [e0].[ContentHash], [e0].[CreatedAt], [e0].[DeletedAt], [e0].[Dimensions], [e0].[IsDeleted], [e0].[Model], [e0].[SourceChunkId], [e0].[SourceId], [e0].[Text], [e0].[UpdatedAt], [e0].[VectorJson]
+      FROM [SourceChunks] AS [s]
+      INNER JOIN (
+          SELECT [s0].[Id], [s0].[ChunkCount], [s0].[Content], [s0].[ContentType], [s0].[CreatedAt], [s0].[DeletedAt], [s0].[ErrorMessage], [s0].[ExternalUrl], [s0].[FileName], [s0].[IsDeleted], [s0].[Language], [s0].[LastIndexedAt], [s0].[NotebookId], [s0].[SizeBytes], [s0].[SourceHash], [s0].[Status], [s0].[StoragePath], [s0].[Title], [s0].[Type], [s0].[UpdatedAt]
+          FROM [Sources] AS [s0]
+          WHERE [s0].[IsDeleted] = CAST(0 AS bit)
+      ) AS [s1] ON [s].[SourceId] = [s1].[Id]
+      LEFT JOIN (
+          SELECT [e].[Id], [e].[ContentHash], [e].[CreatedAt], [e].[DeletedAt], [e].[Dimensions], [e].[IsDeleted], [e].[Model], [e].[SourceChunkId], [e].[SourceId], [e].[Text], [e].[UpdatedAt], [e].[VectorJson]
+          FROM [Embeddings] AS [e]
+          WHERE [e].[IsDeleted] = CAST(0 AS bit)
+      ) AS [e0] ON [s].[Id] = [e0].[SourceChunkId]
+      WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s1].[NotebookId] = @notebookId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (DbType = Guid), @p7='?' (Size = 4000), @p8='?' (Size = 4000), @p9='?' (DbType = Int32), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid), @p12='?' (DbType = Guid), @p13='?' (Size = 4000), @p14='?' (DbType = DateTime2), @p15='?' (DbType = DateTime2), @p16='?' (Size = 4000), @p17='?' (DbType = Boolean), @p18='?' (DbType = Guid), @p19='?' (Size = 4000), @p20='?' (Size = 4000), @p21='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [AIConversations] ([Id], [CitationsJson], [CreatedAt], [DeletedAt], [IsDeleted], [Model], [NotebookId], [Prompt], [Response], [Type], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+      INSERT INTO [StudyGuides] ([Id], [Content], [CreatedAt], [DeletedAt], [Format], [IsDeleted], [NotebookId], [SourceIdsJson], [Title], [UpdatedAt])
+      VALUES (@p12, @p13, @p14, @p15, @p16, @p17, @p18, @p19, @p20, @p21);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt]
+      FROM [Users] AS [u]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Id] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = Int32), @p1='?' (DbType = DateTime2)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Users] SET [AiUsageToday] = @p0, [UpdatedAt] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Boolean), @p5='?' (DbType = Int32), @p6='?' (DbType = DateTime2), @p7='?' (DbType = Int32), @p8='?' (DbType = DateTime2), @p9='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Subscriptions] ([Id], [CreatedAt], [DeletedAt], [EndDate], [IsDeleted], [PlanType], [StartDate], [Status], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (8ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (Size = 4000), @p8='?' (DbType = DateTime2), @p9='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [Notifications] ([Id], [Content], [CreatedAt], [DeletedAt], [IsDeleted], [IsRead], [Title], [Type], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[IsDeleted], [n].[IsRead], [n].[Title], [n].[Type], [n].[UpdatedAt], [n].[UserId]
+      FROM [Notifications] AS [n]
+      WHERE [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@p9='?' (DbType = Guid), @p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (DbType = DateTime2), @p3='?' (DbType = Boolean), @p4='?' (DbType = Boolean), @p5='?' (Size = 4000), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notifications] SET [Content] = @p0, [CreatedAt] = @p1, [DeletedAt] = @p2, [IsDeleted] = @p3, [IsRead] = @p4, [Title] = @p5, [Type] = @p6, [UpdatedAt] = @p7, [UserId] = @p8
+      OUTPUT 1
+      WHERE [Id] = @p9;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[ActionType], [a].[CreatedAt], [a].[DeletedAt], [a].[IsDeleted], [a].[NoteId], [a].[TokensUsed], [a].[UpdatedAt], [a].[UserId]
+      FROM [AiLogs] AS [a]
+      WHERE [a].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (6ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [a].[Id], [a].[Action], [a].[CreatedAt], [a].[DeletedAt], [a].[IpAddress], [a].[IsDeleted], [a].[TargetId], [a].[TargetType], [a].[UpdatedAt], [a].[UserAgent], [a].[UserId]
+      FROM [AuditLogs] AS [a]
+      WHERE [a].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[IsDeleted], [n].[IsRead], [n].[Title], [n].[Type], [n].[UpdatedAt], [n].[UserId]
+      FROM [Notifications] AS [n]
+      WHERE [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notifications] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [s].[Id], [s].[CreatedAt], [s].[DeletedAt], [s].[EndDate], [s].[IsDeleted], [s].[PlanType], [s].[StartDate], [s].[Status], [s].[UpdatedAt], [s].[UserId]
+      FROM [Subscriptions] AS [s]
+      WHERE [s].[Id] = @id AND [s].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Subscriptions] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [s].[Id], [s].[ChunkCount], [s].[Content], [s].[ContentType], [s].[CreatedAt], [s].[DeletedAt], [s].[ErrorMessage], [s].[ExternalUrl], [s].[FileName], [s].[IsDeleted], [s].[Language], [s].[LastIndexedAt], [s].[NotebookId], [s].[SizeBytes], [s].[SourceHash], [s].[Status], [s].[StoragePath], [s].[Title], [s].[Type], [s].[UpdatedAt]
+      FROM [Sources] AS [s]
+      WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id AND [s].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [s].[Id], [s].[ChunkCount], [s].[Content], [s].[ContentType], [s].[CreatedAt], [s].[DeletedAt], [s].[ErrorMessage], [s].[ExternalUrl], [s].[FileName], [s].[IsDeleted], [s].[Language], [s].[LastIndexedAt], [s].[NotebookId], [s].[SizeBytes], [s].[SourceHash], [s].[Status], [s].[StoragePath], [s].[Title], [s].[Type], [s].[UpdatedAt]
+      FROM [Sources] AS [s]
+      WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id AND [s].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Sources] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [s].[Id], [s].[ChunkCount], [s].[Content], [s].[ContentType], [s].[CreatedAt], [s].[DeletedAt], [s].[ErrorMessage], [s].[ExternalUrl], [s].[FileName], [s].[IsDeleted], [s].[Language], [s].[LastIndexedAt], [s].[NotebookId], [s].[SizeBytes], [s].[SourceHash], [s].[Status], [s].[StoragePath], [s].[Title], [s].[Type], [s].[UpdatedAt]
+      FROM [Sources] AS [s]
+      WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id AND [s].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [s].[Id], [s].[ChunkCount], [s].[Content], [s].[ContentType], [s].[CreatedAt], [s].[DeletedAt], [s].[ErrorMessage], [s].[ExternalUrl], [s].[FileName], [s].[IsDeleted], [s].[Language], [s].[LastIndexedAt], [s].[NotebookId], [s].[SizeBytes], [s].[SourceHash], [s].[Status], [s].[StoragePath], [s].[Title], [s].[Type], [s].[UpdatedAt]
+      FROM [Sources] AS [s]
+      WHERE [s].[IsDeleted] = CAST(0 AS bit) AND [s].[Id] = @id AND [s].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Sources] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notebooks] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[Id], [w].[CreatedAt], [w].[DeletedAt], [w].[Description], [w].[IsDeleted], [w].[Name], [w].[OwnerId], [w].[PlanType], [w].[UpdatedAt]
+      FROM [Workspaces] AS [w]
+      WHERE [w].[Id] = @id AND [w].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@workspaceId='?' (DbType = Guid), @userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[WorkspaceId], [w].[UserId], [w].[JoinedAt], [w].[Role]
+      FROM [WorkspaceMembers] AS [w]
+      WHERE [w].[WorkspaceId] = @workspaceId AND [w].[UserId] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      DELETE FROM [WorkspaceMembers]
+      OUTPUT 1
+      WHERE [UserId] = @p0 AND [WorkspaceId] = @p1;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[Id], [w].[CreatedAt], [w].[DeletedAt], [w].[Description], [w].[IsDeleted], [w].[Name], [w].[OwnerId], [w].[PlanType], [w].[UpdatedAt]
+      FROM [Workspaces] AS [w]
+      WHERE [w].[Id] = @id AND [w].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [w].[Id], [w].[CreatedAt], [w].[DeletedAt], [w].[Description], [w].[IsDeleted], [w].[Name], [w].[OwnerId], [w].[PlanType], [w].[UpdatedAt]
+      FROM [Workspaces] AS [w]
+      WHERE [w].[Id] = @id AND [w].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Workspaces] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [c].[Id], [c].[Content], [c].[CreatedAt], [c].[DeletedAt], [c].[IsDeleted], [c].[NoteId], [c].[ParentId], [c].[UpdatedAt], [c].[UserId]
+      FROM [Comments] AS [c]
+      WHERE [c].[Id] = @id AND [c].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [c].[Id], [c].[Content], [c].[CreatedAt], [c].[DeletedAt], [c].[IsDeleted], [c].[NoteId], [c].[ParentId], [c].[UpdatedAt], [c].[UserId]
+      FROM [Comments] AS [c]
+      WHERE [c].[Id] = @id AND [c].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Comments] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [a].[Id], [a].[CreatedAt], [a].[DeletedAt], [a].[FileSize], [a].[FileType], [a].[FileUrl], [a].[IsDeleted], [a].[NoteId], [a].[OcrText], [a].[UpdatedAt]
+      FROM [Attachments] AS [a]
+      WHERE [a].[Id] = @id AND [a].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [a].[Id], [a].[CreatedAt], [a].[DeletedAt], [a].[FileSize], [a].[FileType], [a].[FileUrl], [a].[IsDeleted], [a].[NoteId], [a].[OcrText], [a].[UpdatedAt]
+      FROM [Attachments] AS [a]
+      WHERE [a].[Id] = @id AND [a].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Attachments] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [m].[Id], [m].[CreatedAt], [m].[DeletedAt], [m].[IsDeleted], [m].[MermaidCode], [m].[NoteId], [m].[UpdatedAt], [m].[UserId]
+      FROM [Mindmaps] AS [m]
+      WHERE [m].[Id] = @id AND [m].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [m].[Id], [m].[CreatedAt], [m].[DeletedAt], [m].[IsDeleted], [m].[MermaidCode], [m].[NoteId], [m].[UpdatedAt], [m].[UserId]
+      FROM [Mindmaps] AS [m]
+      WHERE [m].[Id] = @id AND [m].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Mindmaps] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n1].[Id], [n1].[Content], [n1].[CreatedAt], [n1].[DeletedAt], [n1].[FolderId], [n1].[IsDeleted], [n1].[IsPinned], [n1].[Tags], [n1].[Title], [n1].[UpdatedAt], [n1].[UserId], [s].[NoteId], [s].[TagId], [s].[Id], [s].[Color], [s].[CreatedAt], [s].[DeletedAt], [s].[IsDeleted], [s].[Name], [s].[UpdatedAt], [s].[UserId]
+      FROM (
+          SELECT TOP(1) [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+          FROM [Notes] AS [n]
+          WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id
+      ) AS [n1]
+      LEFT JOIN (
+          SELECT [n0].[NoteId], [n0].[TagId], [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+          FROM [NoteTags] AS [n0]
+          INNER JOIN [Tags] AS [t] ON [n0].[TagId] = [t].[Id]
+      ) AS [s] ON [n1].[Id] = [s].[NoteId]
+      ORDER BY [n1].[Id], [s].[NoteId], [s].[TagId]
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notes] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+      FROM [Tags] AS [t]
+      WHERE [t].[Id] = @id AND [t].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+      FROM [Tags] AS [t]
+      WHERE [t].[Id] = @id AND [t].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Tags] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [f].[Id], [f].[Color], [f].[CreatedAt], [f].[DeletedAt], [f].[IsDeleted], [f].[Name], [f].[ParentId], [f].[UpdatedAt], [f].[UserId]
+      FROM [Folders] AS [f]
+      WHERE [f].[IsDeleted] = CAST(0 AS bit) AND [f].[Id] = @id AND [f].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [f].[Id], [f].[Color], [f].[CreatedAt], [f].[DeletedAt], [f].[IsDeleted], [f].[Name], [f].[ParentId], [f].[UpdatedAt], [f].[UserId]
+      FROM [Folders] AS [f]
+      WHERE [f].[IsDeleted] = CAST(0 AS bit) AND [f].[Id] = @id AND [f].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Folders] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit) AND [r].[Id] = @id AND [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit) AND [r].[Id] = @id AND [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (Size = 4000), @p2='?' (DbType = DateTime2), @p3='?' (DbType = DateTime2), @p4='?' (Size = 4000), @p5='?' (DbType = Boolean), @p6='?' (DbType = Guid), @p7='?' (Size = 4000), @p8='?' (DbType = DateTime2), @p9='?' (Size = 4000), @p10='?' (DbType = Guid), @p13='?' (DbType = Guid), @p11='?' (DbType = DateTime2), @p12='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET NOCOUNT ON;
+      INSERT INTO [AuditLogs] ([Id], [Action], [CreatedAt], [DeletedAt], [IpAddress], [IsDeleted], [TargetId], [TargetType], [UpdatedAt], [UserAgent], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10);
+      UPDATE [Roles] SET [DeletedAt] = @p11, [IsDeleted] = @p12
+      OUTPUT 1
+      WHERE [Id] = @p13;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [f].[Id], [f].[Color], [f].[CreatedAt], [f].[DeletedAt], [f].[IsDeleted], [f].[Name], [f].[ParentId], [f].[UpdatedAt], [f].[UserId]
+      FROM [Folders] AS [f]
+      WHERE [f].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+      FROM [Tags] AS [t]
+      WHERE [t].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (9ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+      FROM [Notes] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[UserId] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [w].[Id], [w].[CreatedAt], [w].[DeletedAt], [w].[Description], [w].[IsDeleted], [w].[Name], [w].[OwnerId], [w].[PlanType], [w].[UpdatedAt]
+      FROM [Workspaces] AS [w]
+      WHERE [w].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (11ms) [Parameters=[@ownerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[OwnerId] = @ownerId
+      ORDER BY COALESCE([n].[UpdatedAt], [n].[CreatedAt]) DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@ownerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[OwnerId] = @ownerId
+      ORDER BY COALESCE([n].[UpdatedAt], [n].[CreatedAt]) DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notebooks] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notebooks] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[Id] = @id AND [n].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p2='?' (DbType = Guid), @p0='?' (DbType = DateTime2), @p1='?' (DbType = Boolean)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      UPDATE [Notebooks] SET [DeletedAt] = @p0, [IsDeleted] = @p1
+      OUTPUT 1
+      WHERE [Id] = @p2;
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (1ms) [Parameters=[@ownerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[OwnerId] = @ownerId
+      ORDER BY COALESCE([n].[UpdatedAt], [n].[CreatedAt]) DESC
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (21ms) [Parameters=[@email='?' (Size = 256)], CommandType='Text', CommandTimeout='30']
+      SELECT TOP(1) [u].[Id], [u].[AiUsageResetDate], [u].[AiUsageToday], [u].[AvatarUrl], [u].[CreatedAt], [u].[DeletedAt], [u].[Email], [u].[FullName], [u].[IsActive], [u].[IsDeleted], [u].[PasswordHash], [u].[PlanType], [u].[Role], [u].[RoleId], [u].[UpdatedAt], [r0].[Id], [r0].[CreatedAt], [r0].[DeletedAt], [r0].[Description], [r0].[IsDeleted], [r0].[IsSystem], [r0].[Name], [r0].[UpdatedAt]
+      FROM [Users] AS [u]
+      LEFT JOIN (
+          SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+          FROM [Roles] AS [r]
+          WHERE [r].[IsDeleted] = CAST(0 AS bit)
+      ) AS [r0] ON [u].[RoleId] = [r0].[Id]
+      WHERE [u].[IsDeleted] = CAST(0 AS bit) AND [u].[Email] = @email
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[@p0='?' (DbType = Guid), @p1='?' (DbType = DateTime2), @p2='?' (Size = 4000), @p3='?' (DbType = DateTime2), @p4='?' (DbType = DateTime2), @p5='?' (DbType = Boolean), @p6='?' (Size = 4000), @p7='?' (DbType = DateTime2), @p8='?' (Size = 4000), @p9='?' (Size = 450), @p10='?' (DbType = DateTime2), @p11='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SET IMPLICIT_TRANSACTIONS OFF;
+      SET NOCOUNT ON;
+      INSERT INTO [RefreshTokens] ([Id], [CreatedAt], [CreatedByIp], [DeletedAt], [ExpiresAt], [IsDeleted], [ReplacedByTokenHash], [RevokedAt], [RevokedByIp], [TokenHash], [UpdatedAt], [UserId])
+      VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11);
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (2ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [r].[Id], [r].[CreatedAt], [r].[DeletedAt], [r].[Description], [r].[IsDeleted], [r].[IsSystem], [r].[Name], [r].[UpdatedAt]
+      FROM [Roles] AS [r]
+      WHERE [r].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (7ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [f].[Id], [f].[Color], [f].[CreatedAt], [f].[DeletedAt], [f].[IsDeleted], [f].[Name], [f].[ParentId], [f].[UpdatedAt], [f].[UserId]
+      FROM [Folders] AS [f]
+      WHERE [f].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (4ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [t].[Id], [t].[Color], [t].[CreatedAt], [t].[DeletedAt], [t].[IsDeleted], [t].[Name], [t].[UpdatedAt], [t].[UserId]
+      FROM [Tags] AS [t]
+      WHERE [t].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (5ms) [Parameters=[@userId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n].[Id], [n].[Content], [n].[CreatedAt], [n].[DeletedAt], [n].[FolderId], [n].[IsDeleted], [n].[IsPinned], [n].[Tags], [n].[Title], [n].[UpdatedAt], [n].[UserId]
+      FROM [Notes] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[UserId] = @userId
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (3ms) [Parameters=[], CommandType='Text', CommandTimeout='30']
+      SELECT [w].[Id], [w].[CreatedAt], [w].[DeletedAt], [w].[Description], [w].[IsDeleted], [w].[Name], [w].[OwnerId], [w].[PlanType], [w].[UpdatedAt]
+      FROM [Workspaces] AS [w]
+      WHERE [w].[IsDeleted] = CAST(0 AS bit)
+info: Microsoft.EntityFrameworkCore.Database.Command[20101]
+      Executed DbCommand (10ms) [Parameters=[@ownerId='?' (DbType = Guid)], CommandType='Text', CommandTimeout='30']
+      SELECT [n].[Id], [n].[CreatedAt], [n].[DeletedAt], [n].[Description], [n].[IsDeleted], [n].[IsShared], [n].[Language], [n].[OwnerId], [n].[Title], [n].[UpdatedAt]
+      FROM [Notebooks] AS [n]
+      WHERE [n].[IsDeleted] = CAST(0 AS bit) AND [n].[OwnerId] = @ownerId
+      ORDER BY COALESCE([n].[UpdatedAt], [n].[CreatedAt]) DESC

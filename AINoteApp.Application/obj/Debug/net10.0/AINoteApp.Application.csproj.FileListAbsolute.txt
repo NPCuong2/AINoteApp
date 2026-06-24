@@ -1,0 +1,32 @@
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Application.deps.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Application.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Application.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Domain.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.csproj.AssemblyReference.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.AssemblyInfoInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.AssemblyInfo.cs
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.csproj.CoreCompileInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.sourcelink.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteAp.E42C3057.Up2Date
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\refint\AINoteApp.Application.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\ref\AINoteApp.Application.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.csproj.AssemblyReference.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.AssemblyInfoInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.AssemblyInfo.cs
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.csproj.CoreCompileInputs.cache
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.sourcelink.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\refint\AINoteApp.Application.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteApp.Application.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Application.deps.json
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Application.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Application.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Domain.dll
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\bin\Debug\net10.0\AINoteApp.Domain.pdb
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\AINoteAp.E42C3057.Up2Date
+E:\kythuatlaptrinhnangcao\A3\AINoteApp - Sao chép\AINoteApp\AINoteApp.Application\obj\Debug\net10.0\ref\AINoteApp.Application.dll
